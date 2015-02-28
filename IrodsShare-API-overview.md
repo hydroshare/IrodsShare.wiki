@@ -2,7 +2,7 @@
 
 The IrodsShare API is a python API that connects with a postgresql database and provides an access control layer for iRODS that is much more flexible than that provided by native iRODS. It provides mechanisms for managing users, user groups, and resources. 
 * A user is typically an iRODS user.
-* A user group is what it sounds like: a loosely coupled group of people. Unlike regular iRODS groups, it does not take privilege to create an IrodsShare group, nor to add and remove people from the group. Instead, a simply ownership model allows owners to delegate responsibilities for adding and removing users and generally managing the group. 
+* A user group is what it sounds like: a loosely coupled group of people. Unlike regular iRODS groups, it does not take privilege to create an IrodsShare group, nor to add and remove people from the group. Instead, a simple ownership model for groups allows owners to delegate responsibilities for adding and removing users and generally managing the group. 
 * A resource is a resource as defined in HydroShare, including a specific structure for a file bag containing research data. However, IrodsShare does not care about the format of the underlying files being protected. 
 
 Every elementary object, including users, groups, and resources, is identified inside IrodsShare via a 32-bit uuid that refers to a metadata table. 
