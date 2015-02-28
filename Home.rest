@@ -1,1 +1,3 @@
 IrodsShare: the interface between HydroShare and Irods
+
+IrodsShare is a *filesystem protection layer* that runs on top of iRODS and provides extended protection and user file sharing privileges, much like dropbox or google drive but within iRODS and not requiring a specialized client. Its protection scheme for files includes the ability to share resources with an unlimited number of users and groups, and then allows them to likewise share them with others, with no physical copying of the resources. 
